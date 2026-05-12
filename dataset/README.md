@@ -2,9 +2,9 @@
 
 In this section, we introduce  OCR datasets and briefly describe their tasks and applications.
 
-# Persian Arabic Dataset
+# Persian Dataset
 
-In this section, we introduce Persian and Arabic OCR datasets and briefly describe their tasks and applications
+In this section, we introduce Persian and  OCR datasets and briefly describe their tasks and applications
 
 ## Persian OCR Dataset Summary
 
